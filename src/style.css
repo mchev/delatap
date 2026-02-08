@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  /* Touches Brésil / capoeira : vert profond et or */
+  --color-brasil-green: #047857;
+  --color-brasil-green-light: #d1fae5;
+  --color-brasil-gold: #b45309;
+}
+
+body {
+  font-family: var(--font-body);
+  /* Fond chaud : crème → très léger vert (nature, Brésil) */
+  background: linear-gradient(180deg, #fffbeb 0%, #ecfdf5 50%, #f0fdf4 100%);
+  min-height: 100vh;
+}
+
+/* Roda (cercle) en rappel discret en arrière-plan */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -30%;
+  top: -20%;
+  background: radial-gradient(
+    circle at 50% 20%,
+    rgba(4, 120, 87, 0.04) 0%,
+    transparent 50%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}

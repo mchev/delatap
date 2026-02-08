@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//De la tête aux pieds TAP//1er Baptême Capoeira//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bapteme-tap-2026@delatap.fr
+DTSTAMP:20250208T120000Z
+DTSTART;TZID=Europe/Paris:20260328T133000
+DTEND;TZID=Europe/Paris:20260329T163000
+SUMMARY:1er Baptême São Salvador Capoeira Lyon
+DESCRIPTION:Week-end capoeira avec Mestre Zézo. Stages\, baptême\, feijoada\,
+  soirée Samba União. Inscriptions : https://www.helloasso.com/associations/
+ de-la-tete-aux-pieds-tap/evenements/1er-bapteme-sao-salvador-capoeira-lyon
+LOCATION:Gymnase Anselme\, 14-16 rue Antoinette\, 69003 Lyon
+URL:https://www.helloasso.com/associations/de-la-tete-aux-pieds-tap/evenements
+ /1er-bapteme-sao-salvador-capoeira-lyon
+END:VEVENT
+END:VCALENDAR
